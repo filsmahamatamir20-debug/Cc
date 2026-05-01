@@ -1,0 +1,13 @@
+nav li{
+    display: inline-block;
+    margin-left: 5px;
+}
+article h1{display: inline-block;}
+.w{
+   display: inline-block;
+   width: 30%;
+}
+#ar1 #ar2{
+    display: inline-block;
+
+}
